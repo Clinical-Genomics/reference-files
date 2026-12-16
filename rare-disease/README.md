@@ -7,7 +7,7 @@
 `rare-disease/region/grch38_gnomad_v4.1.1_missense_constraint_regions.bb` and
 `rare-disease/region/grch37_gnomad_v2.1.1_regional_missense_constraint.bb` are bigBed tracks for the
 Scout IGV viewer. They show regions of a transcript with their missense observed/expected (O/E)
-ratio, coloured by the cut-offs that Chen et al. calibrated against the ClinGen framework for ACMG
+ratio, coloured by the cut-offs that Wang et al. (2026) calibrated against the ClinGen framework for ACMG
 PP2 and BP1 ([bioRxiv 10.1101/2024.04.11.588920](https://www.biorxiv.org/content/10.1101/2024.04.11.588920)):
 
 | O/E | Evidence | Colour |

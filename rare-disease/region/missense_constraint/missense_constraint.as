@@ -10,7 +10,7 @@ table missenseConstraint
     uint   thickStart; "Same as chromStart"
     uint   thickEnd;   "Same as chromEnd"
     uint   reserved;   "Colour (itemRgb)"
-    string evidence;   "ACMG band from Chen et al. calibration"
+    string evidence;   "ACMG band from the Wang et al. 2026 calibration"
     string gene;       "Gene symbol"
     string transcript; "Ensembl transcript"
     string obsExp;     "Observed / expected missense variants"

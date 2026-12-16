@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Convert gnomAD regional missense constraint tables to coloured BED9+ files for IGV.
 
-Each region is coloured by the missense O/E cut-offs that Chen et al. calibrated against
+Each region is coloured by the missense O/E cut-offs that Wang et al. (2026) calibrated against
 the ClinGen framework (bioRxiv 10.1101/2024.04.11.588920):
 
     O/E <= 0.36  PP2 moderate
