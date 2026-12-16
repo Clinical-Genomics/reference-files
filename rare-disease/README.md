@@ -31,8 +31,13 @@ Sources, from the public gnomAD bucket `https://storage.googleapis.com/gcp-publi
   coordinates in `release/2.1.1/constraint/gnomad.v2.1.1.lof_metrics.by_transcript.txt.bgz`.
 
 Rebuild with the script and autoSql file in `rare-disease/region/missense_constraint/`, and the UCSC
-`bedToBigBed` tool (e.g. bioconda `ucsc-bedtobigbed`) with UCSC `hg38.chrom.sizes` and `hg19.chrom.sizes`
-(`chr` prefix removed for GRCh37):
+`bedToBigBed` tool with UCSC `hg38.chrom.sizes` and `hg19.chrom.sizes` (`chr` prefix removed for
+GRCh37). The committed files were built with `bedToBigBed` version 502 (bioconda
+`ucsc-bedtobigbed=502`). The same version is available as a container:
+
+```bash
+singularity exec docker://quay.io/biocontainers/ucsc-bedtobigbed:502--ha7d8dd5_0-amd64 bedToBigBed ...
+```
 
 ```bash
 python build_missense_constraint_bed.py v4 gnomad_v4.1.1_all_mcrs.tsv gnomad.v4.1.1.constraint_metrics.tsv.bgz grch38.bed
