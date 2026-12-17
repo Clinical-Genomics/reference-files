@@ -6,6 +6,8 @@
 /home/proj/production/workflows/raredisease/references/gms_rd_4.0/gnomad/grch38_gnomad_genomes_mt_-r3.1-.vcf.gz.tbi
 /home/proj/production/workflows/raredisease/references/gms_rd_4.0/gnomad/grch38_gnomad_reformatted_merged_r4.1-.vcf.gz
 /home/proj/production/workflows/raredisease/references/gms_rd_4.0/gnomad/grch38_gnomad_reformatted_merged_r4.1-.vcf.gz.tbi
+/home/proj/production/workflows/raredisease/references/gms_rd_4.0/gnomad/exomes/grch38_gnomad_exomes_reformatted_merged_r4.1-.vcf.gz
+/home/proj/production/workflows/raredisease/references/gms_rd_4.0/gnomad/exomes/grch38_gnomad_exomes_reformatted_merged_r4.1-.vcf.gz.tbi
 /home/proj/production/workflows/raredisease/references/gms_rd_4.0/grch38_swegen_frequencies_fixploidy_-20190204-.vcf.gz
 /home/proj/production/workflows/raredisease/references/gms_rd_4.0/grch38_swegen_frequencies_fixploidy_-20190204-.vcf.gz.tbi
 /home/proj/production/workflows/raredisease/references/gms_rd_4.0/scout_causatives_liftover38_sorted.vcf.gz
