@@ -1,0 +1,37 @@
+name: Rank model version check
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+    paths:
+      - "**/rank_model/*.ini"
+
+jobs:
+  check-version-bump:
+    # Add the 'skip-version-check' label to a PR to bypass this check
+    if: ${{ !contains(github.event.pull_request.labels.*.name, 'skip-version-check') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check that modified rank models have a bumped version
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          get_version() { git show "$1:$2" 2>/dev/null | grep -m1 -E '^\s*version\s*=' | sed -E 's/.*=\s*//'; }
+          fail=0
+          while IFS= read -r file; do
+            [ -z "$file" ] && continue
+            old=$(get_version "$BASE" "$file")
+            new=$(get_version "$HEAD" "$file")
+            if [ "$old" = "$new" ]; then
+              echo "::error file=$file::Rank model modified but version not updated (still '$new')"
+              fail=1
+            else
+              echo "OK: $file ($old -> $new)"
+            fi
+          done < <(git diff --name-only --diff-filter=M "$BASE...$HEAD" -- '**/rank_model/*.ini')
+          exit $fail
