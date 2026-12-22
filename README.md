@@ -42,3 +42,9 @@ Somalier sites files mirrored from [v0.2.16](https://github.com/brentp/somalier/
 
 See Nallo [README](nallo/README.md).
 
+
+## CI checks
+
+### Rank model version check
+
+Pull requests that modify an existing rank model (`**/rank_model/*.ini`) must also update the `version` under `[Version]` in that file. Newly added files are not checked. If a change does not warrant a version bump (e.g. fixing a comment), add the `skip-version-check` label to the PR to bypass the check.
